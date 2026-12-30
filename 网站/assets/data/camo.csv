@@ -1,0 +1,27 @@
+﻿id,name,en,country,country_id,era,era_id,year,type,type_label,color,fabric,headgear,insignia,confidence,summary
+uk-dpm,英国 DPM,Disruptive Pattern Material,英国,uk,冷战,coldwar,1960s–2010,woodland,林地迷彩,绿/棕/黑/卡其,棉/尼龙混纺,同色帽/盔罩,低可视度徽章,high,笔刷撕裂边缘的英式林地迷彩，多版本（温带/沙漠/城市）。
+us-woodland,美国 M81 Woodland,M81 Woodland,美国,usa,冷战,coldwar,1981–,woodland,林地迷彩,绿/棕/黑/卡其,棉/尼龙混纺,同色帽/盔罩,低可视度徽章,high,四色林地，北约体系最经典的迷彩之一。
+us-dcu,美国 DCU 三色沙漠,Desert Camouflage Uniform,美国,usa,数码迷彩时代,digital,1990s–2000s,desert,沙漠迷彩,沙/棕/浅绿,棉/尼龙混纺,同色帽/盔罩,低可视度徽章,high,三色沙漠，海湾战争/伊拉克/阿富汗前期美军形象。
+us-marpats,美国海军陆战队 MARPAT 林地,Woodland MARPAT,美国,usa,数码迷彩时代,digital,2002–,digital,数码迷彩,绿/棕/黑/卡其,棉/尼龙混纺,同色帽/盔罩,内置 EGA 暗纹,high,陆战队数码林地迷彩，图案中嵌入 EGA 暗纹。
+us-desert-marpats,美国海军陆战队 MARPAT 沙漠,Desert MARPAT,美国,usa,数码迷彩时代,digital,2002–,desert,沙漠迷彩,沙/棕/卡其,棉/尼龙混纺,同色帽/盔罩,内置 EGA 暗纹,high,MARPAT 的沙漠版，USMC 沙漠/干旱环境使用。
+us-ucp,美国陆军 UCP,Universal Camouflage Pattern,美国,usa,数码迷彩时代,digital,2004–2015,digital,数码迷彩,灰/绿/沙,棉/尼龙混纺,同色帽/盔罩,低可视度徽章,high,三色灰绿数码，试图“一套通吃”，后在阿富汗表现不佳。
+us-ocp,美国陆军 OCP,Operational Camouflage Pattern,美国,usa,现代,modern,2015–,multi,多地形迷彩,绿/棕/沙/黑,尼龙/棉防撕裂,同色帽/盔罩,低可视度徽章,high,基于 Scorpion W2 的多地形迷彩，美军全军种现行标准。
+us-aor1,美国海军 AOR1,AOR1,美国,usa,数码迷彩时代,digital,2000s–,desert,沙漠迷彩,沙/棕/卡其,尼龙/棉,同色帽/盔罩,低可视度徽章,medium,海军特种作战/沙漠数码，NWU Type II 等使用。
+multicam,Crye Precision MultiCam,MultiCam,美国,usa,现代,modern,2000s–,multi,多地形迷彩,绿/棕/沙/浅绿,尼龙/棉,同色帽/盔罩,低可视度徽章,high,商业多地形迷彩的代表，7 色、色块+渐变。
+uk-mtp,英国 MTP,Multi-Terrain Pattern,英国,uk,现代,modern,2010–,multi,多地形迷彩,绿/棕/沙/黑,尼龙/棉,同色帽/盔罩,低可视度徽章,high,MultiCam 色盘 + DPM 笔刷形状的英军多地形迷彩。
+de-flecktarn,德国 Flecktarn,Flecktarn,德国,germany,冷战,coldwar,1990s–,woodland,林地迷彩,绿/棕/黑/浅绿,棉/尼龙,同色帽/盔罩,低可视度徽章,high,五色斑点迷彩，远看融合、近看破碎。
+de-wustentarn,德国 Wüstentarn,Wüstentarn,德国,germany,冷战,coldwar,1990s–,desert,沙漠迷彩,沙/棕/浅绿,棉/尼龙,同色帽/盔罩,低可视度徽章,high,Flecktarn 的沙漠版，三色斑点。
+ru-flora,俄罗斯 Flora,Flora,俄罗斯 / 苏联,russia,冷战,coldwar,1990s–2000s,woodland,林地迷彩,绿/棕/黑,棉/尼龙,同色帽/盔罩,低可视度徽章,high,俄军林地迷彩，三色/四色大色块。
+ru-emr,俄罗斯 EMR,EMR,俄罗斯 / 苏联,russia,数码迷彩时代,digital,2000s–,digital,数码迷彩,绿/棕/黑,尼龙/棉,同色帽/盔罩,低可视度徽章,high,俄军数字像素迷彩，替代 Flora。
+su-klmk,苏联 KLMK,KLMK,俄罗斯 / 苏联,russia,前史,early,1970s–,woodland,林地迷彩,绿/卡其/棕,棉,连帽,—,medium,轻便伪装服，狙击手/侦察兵使用。
+cn-type81,中国 81 式迷彩,Type 81,中国,china,冷战,coldwar,1980s–,woodland,林地迷彩,绿/棕/黑/卡其,棉,同色帽/盔罩,低可视度徽章,high,中国 1980s 林地色块迷彩，解放军经典。
+cn-type07,中国 07 式迷彩,Type 07,中国,china,数码迷彩时代,digital,2007–,digital,数码迷彩,绿/棕/黑/灰,涤棉,同色帽/盔罩,低可视度徽章,high,解放军数码迷彩，按军种/地形分色。
+cn-type21,中国 21 式星空迷彩,Type 21,中国,china,现代,modern,2021–,multi,多地形迷彩,多地型,涤棉/尼龙,同色帽/盔罩,低可视度徽章,high,解放军新一代星空迷彩，按地形分发。
+fr-ce,法国 CE,Camouflage Central-Europe,法国,france,冷战,coldwar,1990s–,woodland,林地迷彩,绿/棕/黑,棉/尼龙,同色帽/盔罩,低可视度徽章,high,法军 Central Europe 三色林地迷彩。
+ca-cadpat,加拿大 CADPAT,CADPAT,加拿大 / 澳大利亚 / 其他国家,other,数码迷彩时代,digital,1990s–,digital,数码迷彩,绿/棕/黑/浅绿,尼龙/棉,同色帽/盔罩,低可视度徽章,high,最早大规模列装的数码迷彩之一。
+au-dpcu,澳大利亚 DPCU,DPCU,加拿大 / 澳大利亚 / 其他国家,other,冷战,coldwar,1980s–,woodland,林地迷彩,卡其/绿/棕,棉,同色帽/盔罩,低可视度徽章,high,澳大利亚林地/干旱通用迷彩，低对比。
+it-vegetato,意大利 Vegetato,Vegetato,加拿大 / 澳大利亚 / 其他国家,other,冷战,coldwar,1990s–,woodland,林地迷彩,绿/棕/黑/卡其,棉/尼龙,同色帽/盔罩,低可视度徽章,medium,意大利林地迷彩，绿/棕/黑/卡其色块。
+se-m90,瑞典 M90,M90,加拿大 / 澳大利亚 / 其他国家,other,冷战,coldwar,1990s–,woodland,林地迷彩,绿/黑/卡其,棉/尼龙,同色帽/盔罩,低可视度徽章,medium,瑞典几何色块迷彩，适合北欧林地。
+de-wwi-camo,德军头盔手绘迷彩,WWI German Helmet Camo,德国,germany,第一次世界大战,wwi,1917–1918,woodland,林地迷彩,绿/棕/赭/黑,钢盔漆面,钢盔,—,medium,一战后期德军在钢盔上手绘迷彩，是最早的单兵迷彩实践之一。
+de-wwii-splitter,德国 Splittermuster 碎片迷彩,Splittermuster,德国,germany,第二次世界大战,wwii,1930s–1945,woodland,林地迷彩,绿/棕/浅绿,棉/尼龙,同色帽/盔罩,—,medium,二战德军碎片迷彩，Zeltbahn/罩衫使用。
+uk-wwii-denison,英国 Denison 突击罩衫,Denison Smock,英国,uk,第二次世界大战,wwii,1942–,woodland,林地迷彩,绿/棕/卡其,厚棉,贝雷帽/盔,—,medium,英军空降兵/突击队的笔刷迷彩罩衫。
